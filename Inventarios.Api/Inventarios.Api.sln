@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventarios.Api", "Inventarios.Api.csproj", "{999A7CCD-AC1A-4551-999A-E9445AF463C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orders.Api", "..\Orders.Api\Orders.Api.csproj", "{374E4474-5C16-4E5A-A4F9-B56DC12B3C46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventarios.MVC", "..\Inventarios.MVC\Inventarios.MVC.csproj", "{535D0F2E-8397-4D68-A547-F0F461BD9179}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{999A7CCD-AC1A-4551-999A-E9445AF463C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{999A7CCD-AC1A-4551-999A-E9445AF463C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{999A7CCD-AC1A-4551-999A-E9445AF463C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{999A7CCD-AC1A-4551-999A-E9445AF463C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{374E4474-5C16-4E5A-A4F9-B56DC12B3C46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{374E4474-5C16-4E5A-A4F9-B56DC12B3C46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{374E4474-5C16-4E5A-A4F9-B56DC12B3C46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{374E4474-5C16-4E5A-A4F9-B56DC12B3C46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{535D0F2E-8397-4D68-A547-F0F461BD9179}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{535D0F2E-8397-4D68-A547-F0F461BD9179}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{535D0F2E-8397-4D68-A547-F0F461BD9179}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{535D0F2E-8397-4D68-A547-F0F461BD9179}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C102B0A7-55E4-4A07-BB31-C0CF73E6EB91}
+	EndGlobalSection
+EndGlobal

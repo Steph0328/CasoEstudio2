@@ -1,0 +1,34 @@
+﻿@model Inventarios.MVC.Models.OrderCreateViewModel
+
+@{
+    ViewData["Title"] = "Crear Orden";
+}
+
+<h1>Crear Orden</h1>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label for="SelectedProductId">Producto</label>
+        <select asp-for="SelectedProductId" class="form-control"
+                asp-items="@(new SelectList(Model.AvailableProducts, "Id", "Name"))">
+            <option value="">-- Seleccione un producto --</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Quantity" class="control-label"></label>
+        <input asp-for="Quantity" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UnitPrice" class="control-label"></label>
+        <input asp-for="UnitPrice" class="form-control" />
+        <small class="form-text text-muted">
+            Si lo dejas en 0, se intentará usar el precio del producto del inventario.
+        </small>
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-primary">Crear Orden</button>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</form>

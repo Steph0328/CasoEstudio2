@@ -1,0 +1,47 @@
+﻿@model IEnumerable<Inventarios.MVC.Models.OrderViewModel>
+
+@{
+    ViewData["Title"] = "Órdenes";
+}
+
+<h1>Órdenes</h1>
+
+<p>
+    <a asp-controller="Orders" asp-action="Create" class="btn btn-primary">Crear Orden</a>
+    <a asp-controller="Products" asp-action="Index" class="btn btn-secondary">Ver Productos</a>
+</p>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Fecha</th>
+            <th>Estado</th>
+            <th>Total</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var o in Model)
+        {
+            <tr>
+                <td>@o.Id</td>
+                <td>@o.CreatedAt</td>
+                <td>@o.Status</td>
+                <td>@o.TotalAmount</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@o.Id" class="btn btn-sm btn-info">Detalles</a>
+
+                    <form asp-action="Cancel" asp-route-id="@o.Id" method="post" style="display:inline;">
+                        <button type="submit" class="btn btn-sm btn-danger">Cancelar</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
